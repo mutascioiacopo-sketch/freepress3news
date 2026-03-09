@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title></title>
+    <link>//localhost:1313/</link>
+    <description>Recent content on </description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <lastBuildDate>Mon, 09 Mar 2026 15:48:12 +0000</lastBuildDate>
+    <atom:link href="//localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Trump Iran Escalation</title>
+      <link>//localhost:1313/posts/trump-iran-escalation/</link>
+      <pubDate>Mon, 09 Mar 2026 15:48:12 +0000</pubDate>
+      <guid>//localhost:1313/posts/trump-iran-escalation/</guid>
+      <description>&lt;p&gt;Washington Alza il Livello di Escalation
+​Il presidente USA minaccia nuovi attacchi «in aree e gruppi mai colpiti prima». Teheran si prepara alla risposta&amp;hellip;&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>
